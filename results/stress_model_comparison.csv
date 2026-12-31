@@ -1,0 +1,4 @@
+Model,Accuracy,Stress Precision,Stress Recall,Stress F1-score
+Logistic Regression,0.7020979020979021,0.69,0.77,0.73
+SVM,0.6909090909090909,0.69,0.74,0.71
+KNN,0.606993006993007,0.61,0.67,0.64
